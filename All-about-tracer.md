@@ -1,5 +1,4 @@
 Welcome to the tracer wiki!
-# All about tracer
 ## Постановка задачи
 Требовалось реализовать передачу сигналов SIGSTOP и SIGCONT процессам, которые запущены внутри roslaunch.
 Пользователь, передавая сигнал только roslaunch, хочет тем самым останавливать/возобновлять его дочерние процессы.
@@ -19,5 +18,6 @@ Welcome to the tracer wiki!
 
 Сборка:
 `g++ -std=c++11 -o tracer tracer.cpp`
+
 Запуск:
 `./tracer roslaunch roscpp_tutorials talker_listener.launch`
