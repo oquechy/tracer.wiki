@@ -20,4 +20,9 @@ Welcome to the tracer wiki!
 `g++ -std=c++11 -o tracer tracer.cpp`
 
 Запуск:
-`./tracer roslaunch roscpp_tutorials talker_listener.launch`
+`./tracer roslaunch example.launch`
+
+Запускаются 30 нодов turtlesim_node, которые слушают команды одного turtle_teleop_key. Можно остановить их одной командой 
+`pkill -SIGSTOP roslaunch`
+и возобновить командой 
+`pkill -SIGCONT roslaunch`
